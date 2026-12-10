@@ -1,0 +1,65 @@
+WORLD SIMULATOR: PLAY GOD — THIRD-PARTY NOTICES
+Copyright (c) 2026 AshWorkz. All rights reserved.
+
+This application includes or depends on the following software. The notices
+below are provided for attribution and license compliance. Full license texts
+for the runtime components are in the licenses folder beside this file.
+
+ELECTRON
+  Electron 45.6.2
+  Copyright (c) Electron contributors; Copyright (c) 2013-2020 GitHub Inc.
+  MIT License. See LICENSE.electron.txt in the application folder.
+
+CHROMIUM
+  Chromium, as embedded in Electron.
+  Copyright (c) The Chromium Authors.
+  BSD-style licenses and additional third-party licenses.
+  See LICENSES.chromium.html in the application folder.
+
+NODE.JS
+  Node.js, as embedded in Electron.
+  Copyright Node.js contributors.
+  MIT License and third-party licenses included with Electron/Chromium.
+
+THREE.JS
+  three.js 0.187.0
+  Copyright (c) 2010-2026 three.js authors.
+  MIT License. Full text: licenses/three-LICENSE.txt.
+  The Three.js library is bundled into the renderer.
+
+FONTS
+  Sora
+  Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)
+  SIL Open Font License, Version 1.1. Full text: licenses/sora-OFL.txt.
+
+  Unbounded
+  Copyright 2022 The Unbounded Project Authors
+  (https://github.com/googlefonts/unbounded)
+  SIL Open Font License, Version 1.1. Full text:
+  licenses/unbounded-OFL.txt.
+
+  IBM Plex Mono
+  Copyright 2017 IBM Corporation.
+  SIL Open Font License, Version 1.1. Full text:
+  licenses/ibm-plex-mono-OFL.txt.
+
+  Fonts are bundled as WOFF2 files for offline use. No font files are
+  downloaded at runtime.
+
+BUILD AND TEST TOOLS (not part of the runtime application)
+  esbuild 0.28.2 — MIT License. licenses/esbuild-LICENSE.md.
+  electron-builder 26.18.0 — MIT License.
+    licenses/electron-builder-LICENSE.txt.
+  Playwright Core 1.65.2 — Apache License 2.0.
+    licenses/playwright-LICENSE.txt.
+  @resvg/resvg-js 2.6.2 — Mozilla Public License 2.0.
+    licenses/resvg-LICENSE.txt.
+
+  These tools are used to build, package, and test the application and are
+  not loaded by the shipped app.
+
+The AshWorkz name, ember mark, splash artwork, menu artwork, interface, and
+game code are the property of AshWorkz and are not covered by the third-party
+licenses above.
+
+No third-party CDN, analytics, or remote font service is used at runtime.
