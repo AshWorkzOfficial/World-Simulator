@@ -14,14 +14,14 @@ The world is seen from above in soft, readable 2D. When you want to look closer 
 
 ## Install and run
 
-Two Windows x64 builds are included in <code>release/</code>:
+Two Windows x64 builds are included in <code>[releases tab](https://github.com/AshWorkzOfficial/World-Simulator/releases/tag/Release)</code> and are NOT opensource:
 
 | Build | File | Notes |
 |---|---|---|
-| Installer | <code>release/WorldSimulator-PlayGod-Setup-1.0.1.exe</code> | Per-user install, desktop and Start Menu shortcuts, uninstaller included. |
-| Portable | <code>release/WorldSimulator-PlayGod-Portable-1.0.1.exe</code> | Self-extracting portable launcher. Saves still live in your Windows app-data folder. |
+| Installer | <code[>release/WorldSimulator-PlayGod-Setup-1.0.1.exe](https://github.com/AshWorkzOfficial/World-Simulator/releases/tag/Release)</code> | Per-user install, desktop and Start Menu shortcuts, uninstaller included. |
+| Portable | <code>[release/WorldSimulator-PlayGod-Portable-1.0.1.exe](https://github.com/AshWorkzOfficial/World-Simulator/releases/tag/Release)</code> | Self-extracting portable launcher. Saves still live in your Windows app-data folder. |
 
-Requirements: **Windows 10 or 11, 64-bit**, an OpenGL/WebGL-capable graphics driver, and a connection to your chosen AI provider for wishes and conversations. OpenRouter needs internet access; a local OpenAI-compatible server may not. The 2D world, simulation, journal, and tutorial work without a provider.
+Requirements: **Windows 10 or 11, 64-bit**, an OpenGL/WebGL-capable graphics driver, and a connection to your chosen AI provider for wishes and conversations. OpenRouter needs internet access; a local OpenAI-compatible server may not. The 2D world, simulation, journal, and tutorial work without a provider. 
 
 The builds are **not code-signed**. Windows SmartScreen may show a warning on first launch. Choose **More info → Run anyway** only if you trust this copy.
 
